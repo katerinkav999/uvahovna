@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Úvahovna · interaktivní úvahy a vzdělávací projekty</title>
+<meta name="description" content="Osobní prostor pro úvahy a vzdělávací projekty. Interaktivní texty, které se dají číst, zkoumat i sdílet.">
+<link rel="canonical" href="https://uvahovna.cz/">
+<meta property="og:title" content="Úvahovna · interaktivní úvahy a vzdělávací projekty">
+<meta property="og:description" content="Souvislosti nevzniknou z dalších informací. Vzniknou tam, kam upřeme pozornost.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://uvahovna.cz/">
+<meta property="og:site_name" content="Úvahovna">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:image" content="https://uvahovna.cz/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Úvahovna – rozptýlené body, které se v kruhu pozornosti skládají do souvislostí">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b0e">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{
+  --ink:#0b0b0e;--ink2:#121217;--text:#ece6da;--dim:#a39d92;--faint:#6b675f;
+  --gold:#d2b277;--gold2:#9c7a3f;--sea:#7fa9b8;--line:rgba(236,230,218,.13);
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","Noto Serif",Georgia,serif;
+  --sans:"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --pad:clamp(20px,6vw,104px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--ink);color:var(--text);font:400 17px/1.65 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit}
+p{margin:0 0 1em}
+::selection{background:var(--gold);color:var(--ink)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px;border-radius:8px}
+.skip{position:absolute;left:16px;top:-80px;z-index:50;padding:10px 16px;border-radius:10px;background:var(--gold);color:var(--ink);text-decoration:none;font-weight:600}
+.skip:focus{top:16px}
+
+/* ---------- top ---------- */
+.top{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:18px var(--pad);pointer-events:none;transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
+.top.solid{background:rgba(11,11,14,.82);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom-color:var(--line)}
+.top a{pointer-events:auto;text-decoration:none}
+.brand{display:flex;align-items:center;gap:10px;font:400 22px/1 var(--serif);letter-spacing:.01em}
+.brand svg{width:22px;height:22px}
+.top nav{display:flex;gap:clamp(16px,3vw,30px);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+.top nav a{transition:color .3s}
+.top nav a:hover{color:var(--text)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:grid;align-items:center;padding:120px var(--pad) 96px;overflow:hidden}
+#lens{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:140px;background:linear-gradient(rgba(11,11,14,0),var(--ink));pointer-events:none}
+.hero-in{position:relative;z-index:2;max-width:760px;pointer-events:none}
+.hero-in a{pointer-events:auto}
+.kicker{margin:0 0 20px;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+h1{margin:0 0 26px;font:400 clamp(56px,13vw,168px)/.9 var(--serif);letter-spacing:-.025em;text-shadow:0 0 40px var(--ink)}
+.lead{max-width:24ch;margin:0 0 18px;font:400 clamp(21px,2.5vw,30px)/1.38 var(--serif);text-shadow:0 0 24px var(--ink)}
+.hint{max-width:42ch;margin:0;color:var(--dim);font-size:15px;text-shadow:0 0 18px var(--ink)}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:34px;padding:12px 22px;border:1px solid var(--line);border-radius:999px;background:rgba(11,11,14,.55);text-decoration:none;font-size:15px;transition:border-color .3s,background .3s}
+.cta:hover{border-color:var(--gold);background:rgba(210,178,119,.1)}
+.cta i{font-style:normal;display:inline-block;transition:transform .3s var(--ease)}
+.cta:hover i{transform:translateY(3px)}
+
+/* ---------- sections ---------- */
+.sec{max-width:1280px;margin:0 auto;padding:clamp(72px,11vw,140px) var(--pad)}
+.sec-h{display:flex;align-items:baseline;gap:18px;margin:0 0 clamp(28px,4vw,48px)}
+.sec-h span{color:var(--gold);font-size:13px;letter-spacing:.22em}
+h2{margin:0;font:400 clamp(36px,5vw,58px)/1.05 var(--serif);letter-spacing:-.01em}
+
+.cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:24px}
+.cards>li{display:flex}
+.card{position:relative;flex:1;display:flex;gap:28px;padding:34px;border:1px solid var(--line);border-radius:24px;background:radial-gradient(460px circle at var(--mx,30%) var(--my,30%),rgba(210,178,119,.11),rgba(210,178,119,0) 62%),var(--ink2);text-decoration:none;transition:border-color .45s var(--ease),transform .45s var(--ease)}
+a.card:hover{border-color:rgba(210,178,119,.5);transform:translateY(-3px)}
+.card .ico{flex:none;width:96px;height:96px}
+.card .ico circle{fill:none;stroke-width:1.4;transition:transform .9s var(--ease)}
+.card .c1{stroke:var(--gold);transform:translateX(-13px)}
+.card .c2{stroke:var(--sea);transform:translateX(13px)}
+a.card:hover .c1,a.card:focus-visible .c1,a.card:hover .c2,a.card:focus-visible .c2{transform:translateX(0)}
+.card .ico text{fill:var(--dim);font:400 13px var(--serif);opacity:0;transition:opacity .6s .25s}
+a.card:hover .ico text,a.card:focus-visible .ico text{opacity:1}
+.txt{display:flex;flex-direction:column;min-width:0}
+.num{font-size:12px;letter-spacing:.22em;color:var(--faint);margin-bottom:10px}
+.kind{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.title{margin:6px 0 2px;font:400 clamp(34px,3.6vw,44px)/1.05 var(--serif)}
+.sub{font:italic 400 19px/1.35 var(--serif);color:var(--dim)}
+.desc{margin:16px 0 0;color:rgba(236,230,218,.86)}
+.meta{margin-top:14px;font-size:13px;color:var(--faint)}
+.go{margin-top:auto;padding-top:18px;color:var(--gold);font-size:15px}
+.go i{font-style:normal;display:inline-block;transition:transform .35s var(--ease)}
+a.card:hover .go i{transform:translateX(6px)}
+.soon{border-style:dashed;background:transparent;color:var(--dim)}
+.soon .ico circle{stroke:var(--faint);stroke-dasharray:3 6}
+.soon .title{color:var(--dim)}
+.pulse{display:inline-block;width:8px;height:8px;margin-right:10px;border-radius:50%;background:var(--gold);vertical-align:middle;animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1)}}
+
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(28px,6vw,96px);align-items:start;border-top:1px solid var(--line)}
+.about .big{font:400 clamp(24px,2.8vw,34px)/1.35 var(--serif);margin:0}
+.about .col p{color:rgba(236,230,218,.86);max-width:60ch}
+
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;max-width:1280px;margin:0 auto;padding:28px var(--pad) 40px;border-top:1px solid var(--line);color:var(--faint);font-size:14px}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.d2{transition-delay:.12s}
+
+@media (max-width:760px){
+  .top nav{display:none}
+  .about{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .card{flex-direction:column;gap:18px;padding:26px}
+  .card .ico{width:72px;height:72px}
+}
+@media (prefers-reduced-motion:reduce){
+  .js .rv{opacity:1;transform:none;transition:none}
+  .pulse{animation:none;opacity:.8}
+  .card,.card .ico circle,.go i,.cta i{transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#projekty">Přeskočit na projekty</a>
+
+<header class="top" id="top">
+  <a class="brand" href="./" aria-label="Úvahovna, úvod">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="#d2b277" stroke-width="1.3"/><circle cx="9" cy="13.5" r="1.4" fill="#ece6da"/><circle cx="14.5" cy="9.5" r="1.4" fill="#ece6da"/><path d="M9 13.5 14.5 9.5" stroke="#d2b277" stroke-width="1"/></svg>
+    úvahovna
+  </a>
+  <nav aria-label="Hlavní navigace"><a href="#projekty">Projekty</a><a href="#o-webu">O webu</a></nav>
+</header>
+
+<main>
+<section class="hero" aria-label="Úvod">
+  <canvas id="lens" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <p class="kicker">Interaktivní úvahy a vzdělávací projekty</p>
+    <h1>úvahovna</h1>
+    <p class="lead">Souvislosti nevzniknou z dalších informací. Vzniknou tam, kam upřeme pozornost.</p>
+    <p class="hint">Pohněte kurzorem nebo prstem. Tam, kam upřete pozornost, se rozptýlené body zklidní a začnou skládat do souvislostí.</p>
+    <a class="cta" href="#projekty">Projekty <i aria-hidden="true">↓</i></a>
+  </div>
+</section>
+
+<section class="sec" id="projekty" aria-labelledby="h-projekty">
+  <div class="sec-h rv"><span>01</span><h2 id="h-projekty">Projekty</h2></div>
+  <ol class="cards">
+    <li class="rv">
+      <a class="card" href="nedualita/">
+        <svg class="ico" viewBox="0 0 96 96" aria-hidden="true">
+          <circle class="c1" cx="48" cy="48" r="30"/>
+          <circle class="c2" cx="48" cy="48" r="30"/>
+          <text x="48" y="92" text-anchor="middle">ne-dva</text>
+        </svg>
+        <span class="txt">
+          <span class="num">01</span>
+          <span class="kind">Interaktivní esej</span>
+          <b class="title">Ne-dva</b>
+          <span class="sub">Dvě pravdy a Sútra srdce</span>
+          <span class="desc">Nedualita neznamená, že je všechno jedno. Znamená, že nic není oddělené. Esej o dvou pravdách, prázdnotě, já, hranicích a vědomé volbě, s doslovem o pohledu přes AI.</span>
+          <span class="meta">Verze 2.7 · prosinec 2026</span>
+          <span class="go">Vstoupit <i aria-hidden="true">→</i></span>
+        </span>
+      </a>
+    </li>
+    <li class="rv d2">
+      <div class="card soon">
+        <svg class="ico" viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="30"/></svg>
+        <span class="txt">
+          <span class="num">02</span>
+          <span class="kind"><span class="pulse" aria-hidden="true"></span>Připravuje se</span>
+          <b class="title">Další úvaha</b>
+          <span class="desc">Sem budou přibývat další projekty.</span>
+        </span>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section class="sec about" id="o-webu" aria-labelledby="h-o-webu">
+  <div class="rv">
+    <div class="sec-h"><span>02</span><h2 id="h-o-webu">O webu</h2></div>
+    <p class="big">Místo, kde se složité věci dají prozkoumat pomalu, z více stran a vlastníma rukama.</p>
+  </div>
+  <div class="col rv d2">
+    <p>Úvahovna je osobní prostor pro úvahy a vzdělávací projekty. Každý projekt je samostatný interaktivní text: dá se číst, zkoumat a sdílet dál.</p>
+    <p>Nejde o rychlé odpovědi. Jde o to, aby si člověk mohl složitou věc prohlédnout zblízka a odnést si z ní vlastní porozumění.</p>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <span>© 2026 uvahovna.cz</span>
+  <span>Interaktivní úvahy a vzdělávací projekty</span>
+</footer>
+
+<script>
+(() => {
+'use strict';
+const root = document.documentElement;
+root.classList.add('js');
+const RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const TAU = Math.PI * 2;
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const sstep = (a, b, x) => { const t = clamp((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
+
+/* header background after scrolling */
+const top = document.getElementById('top');
+const onScroll = () => { if (top) top.classList.toggle('solid', window.scrollY > 40); };
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+/* reveal on scroll */
+const rv = Array.from(document.querySelectorAll('.rv'));
+if ('IntersectionObserver' in window && !RM) {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  rv.forEach(el => io.observe(el));
+} else {
+  rv.forEach(el => el.classList.add('in'));
+}
+
+/* card spotlight follows the pointer */
+Array.from(document.querySelectorAll('.card')).forEach(c => {
+  c.addEventListener('pointermove', e => {
+    const r = c.getBoundingClientRect();
+    c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+    c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+  }, { passive: true });
+});
+
+/* ---------- the lens of attention ---------- */
+const cv = document.getElementById('lens');
+const hero = cv && cv.parentElement;
+const ctx = cv && cv.getContext ? cv.getContext('2d') : null;
+if (!ctx || !hero) return;
+
+let w = 0, h = 0, R = 160, t = 0, last = 0, running = false, visible = true, lastPtr = -1e9;
+let pts = [];
+const lens = { x: 0, y: 0, tx: 0, ty: 0, ready: false };
+const GOLD = [210, 178, 119], TEXT = [236, 230, 218];
+
+const target = () => Math.round(clamp(w * h / 5000, 70, 320));
+const mk = () => ({ x: Math.random() * w, y: Math.random() * h, vx: (Math.random() - .5) * 14, vy: (Math.random() - .5) * 14, ph: Math.random() * TAU, k: 0 });
+const anchor = () => (w > 820 ? { x: w * .7, y: h * .5, ax: w * .15, ay: h * .24 } : { x: w * .5, y: h * .76, ax: w * .3, ay: h * .1 });
+
+function resize() {
+  const r = cv.getBoundingClientRect();
+  const w0 = w, h0 = h;
+  w = Math.max(1, r.width); h = Math.max(1, r.height);
+  const dpr = Math.min(2, window.devicePixelRatio || 1);
+  cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  R = clamp(Math.min(w, h) * .25, 110, 230);
+  const n = target();
+  if (!pts.length || !w0 || !h0) {
+    pts = Array.from({ length: n }, mk);
+  } else {
+    const sx = w / w0, sy = h / h0;
+    pts.forEach(p => { p.x *= sx; p.y *= sy; });
+    while (pts.length < n) pts.push(mk());
+    if (pts.length > n) pts.length = n;
+  }
+  const a = anchor();
+  if (!lens.ready) { lens.x = lens.tx = a.x; lens.y = lens.ty = a.y; lens.ready = true; }
+  else if (w0 && h0) { lens.x *= w / w0; lens.y *= h / h0; lens.tx *= w / w0; lens.ty *= h / h0; }
+  if (!running) draw();
+}
+
+function step(dt) {
+  t += dt;
+  if (performance.now() - lastPtr > 2600) {
+    const a = anchor();
+    lens.tx = a.x + a.ax * Math.sin(t * .21);
+    lens.ty = a.y + a.ay * Math.sin(t * .29 + 1.3);
+  }
+  const k = 1 - Math.exp(-5 * dt);
+  lens.x += (lens.tx - lens.x) * k;
+  lens.y += (lens.ty - lens.y) * k;
+  const m = 20;
+  for (const p of pts) {
+    const d = Math.hypot(p.x - lens.x, p.y - lens.y);
+    const f = 1 - .82 * sstep(R, R * .3, d);
+    p.x += p.vx * dt * f; p.y += p.vy * dt * f;
+    if (p.x < -m) p.x = w + m; else if (p.x > w + m) p.x = -m;
+    if (p.y < -m) p.y = h + m; else if (p.y > h + m) p.y = -m;
+  }
+}
+
+function draw() {
+  ctx.clearRect(0, 0, w, h);
+  const g = ctx.createRadialGradient(lens.x, lens.y, 0, lens.x, lens.y, R * 1.3);
+  g.addColorStop(0, 'rgba(210,178,119,0.08)');
+  g.addColorStop(1, 'rgba(210,178,119,0)');
+  ctx.fillStyle = g;
+  ctx.beginPath(); ctx.arc(lens.x, lens.y, R * 1.3, 0, TAU); ctx.fill();
+
+  const inside = [];
+  for (const p of pts) {
+    p.k = sstep(R, R * .35, Math.hypot(p.x - lens.x, p.y - lens.y));
+    if (p.k > .02) inside.push(p);
+  }
+  const L = R * .62, L2 = L * L;
+  ctx.lineWidth = 1;
+  for (let i = 0; i < inside.length; i++) {
+    const a = inside[i];
+    for (let j = i + 1; j < inside.length; j++) {
+      const b = inside[j];
+      const dx = a.x - b.x, dy = a.y - b.y, dd = dx * dx + dy * dy;
+      if (dd < L2) {
+        const al = (1 - Math.sqrt(dd) / L) * Math.min(a.k, b.k) * .55;
+        ctx.strokeStyle = 'rgba(210,178,119,' + al.toFixed(3) + ')';
+        ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+      }
+    }
+  }
+  for (const p of pts) {
+    const tw = .78 + .22 * Math.sin(t * 1.3 + p.ph);
+    const k = p.k;
+    const c = [0, 1, 2].map(i => Math.round(TEXT[i] + (GOLD[i] - TEXT[i]) * k));
+    ctx.fillStyle = 'rgba(' + c[0] + ',' + c[1] + ',' + c[2] + ',' + ((.17 + .75 * k) * tw).toFixed(3) + ')';
+    ctx.beginPath(); ctx.arc(p.x, p.y, .9 + 1.4 * k, 0, TAU); ctx.fill();
+  }
+  ctx.strokeStyle = 'rgba(210,178,119,0.18)';
+  if (ctx.setLineDash) ctx.setLineDash([2, 7]);
+  ctx.beginPath(); ctx.arc(lens.x, lens.y, R, 0, TAU); ctx.stroke();
+  if (ctx.setLineDash) ctx.setLineDash([]);
+}
+
+function frame(now) {
+  if (!running) return;
+  const dt = Math.min(.05, Math.max(0, (now - last) / 1000));
+  last = now;
+  step(dt); draw();
+  window.requestAnimationFrame(frame);
+}
+function start() {
+  if (running || RM || !visible || document.hidden) return;
+  running = true; last = performance.now();
+  window.requestAnimationFrame(frame);
+}
+function stop() { running = false; }
+
+function aim(e) {
+  const r = cv.getBoundingClientRect();
+  lens.tx = e.clientX - r.left; lens.ty = e.clientY - r.top;
+  lastPtr = performance.now();
+  if (RM) { lens.x = lens.tx; lens.y = lens.ty; draw(); }
+}
+hero.addEventListener('pointermove', aim, { passive: true });
+hero.addEventListener('pointerdown', aim, { passive: true });
+
+if ('IntersectionObserver' in window) {
+  new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible) start(); else stop(); }).observe(hero);
+}
+document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); else start(); });
+let rz = 0;
+window.addEventListener('resize', () => { window.clearTimeout(rz); rz = window.setTimeout(resize, 120); });
+
+resize();
+start();
+})();
+</script>
+</body>
+</html>

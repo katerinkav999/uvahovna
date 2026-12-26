@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="cs">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>Ne-dva · interaktivní esej o nedualitě</title>
@@ -763,7 +763,8 @@ html:not(.js) .ja-more{display:none}
   html:not(.js) .ja-head{display:none}
 }
 @media (max-width:380px){.ja-stage .seg button{padding:8px 10px;font-size:.8rem}}
-.foot-home{margin-bottom:1.6em}.foot-home a{display:inline-block;padding:10px 18px;border:1px solid var(--line);border-radius:999px;color:var(--text);text-decoration:none;transition:border-color .3s}.foot-home a:hover{border-color:var(--gold)}
+.uv-crumb{position:fixed;top:20px;left:var(--pad);z-index:60;display:flex;align-items:baseline;gap:12px;color:#fff;mix-blend-mode:difference}.uv-crumb .brand{position:static;mix-blend-mode:normal}.uv-home{display:inline-flex;align-items:center;gap:8px;align-self:center;color:#fff;text-decoration:none;font-size:.68rem;letter-spacing:.32em;text-transform:uppercase;opacity:.82;transition:opacity .3s}.uv-home:hover,.uv-home:focus-visible{opacity:1}.uv-home svg{width:17px;height:17px;flex:none}.uv-sep{font-size:.8rem;opacity:.45;transition:opacity .4s}.uv-crumb:has(.brand.away) .uv-sep{opacity:0}@media (max-width:760px){.hero-top{top:66px}.hero-state{top:clamp(100px,14vh,130px)}}
+.uv-more{max-width:1180px;margin:0 auto;padding:clamp(56px,8vw,96px) var(--pad,24px) clamp(48px,7vw,80px);color:#ece6da;font:400 17px/1.6 "Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}.uv-more h2{margin:0 0 22px;font:500 12.5px/1.4 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#d2b277}.uv-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:16px;list-style:none;margin:0;padding:0}.uv-card{display:flex;flex-direction:column;gap:8px;height:100%;box-sizing:border-box;padding:26px 28px;border:1px solid rgba(236,230,218,.13);border-radius:22px;background:rgba(236,230,218,.025);color:#ece6da;text-decoration:none;transition:border-color .3s,transform .3s}.uv-card:hover,.uv-card:focus-visible{border-color:rgba(210,178,119,.55);transform:translateY(-2px)}.uv-kind{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#a39d92}.uv-title{font:400 clamp(26px,3vw,32px)/1.15 "Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","Noto Serif",Georgia,serif}.uv-sub{font:italic 400 17px/1.4 "Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","Noto Serif",Georgia,serif;color:#a39d92}.uv-desc{font-size:15.5px;line-height:1.55;color:#a39d92}.uv-rel{font-size:14.5px;color:#d2b277}.uv-go{margin-top:auto;padding-top:8px;font-size:14px;color:#ece6da}.uv-go i{font-style:normal;display:inline-block;transition:transform .3s}.uv-card:hover .uv-go i{transform:translateX(5px)}.uv-all{display:inline-block;margin-top:24px;padding:10px 18px;border:1px solid rgba(236,230,218,.13);border-radius:999px;color:#ece6da;text-decoration:none;font-size:15px;transition:border-color .3s}.uv-all:hover,.uv-all:focus-visible{border-color:#d2b277}@media (prefers-reduced-motion:reduce){.uv-card,.uv-go i{transition:none}.uv-card:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -771,7 +772,7 @@ html:not(.js) .ja-more{display:none}
 <div class="cur-ring" aria-hidden="true"></div>
 <div class="cur-dot" aria-hidden="true"></div>
 
-<a class="brand" href="#uvod" aria-label="Ne-dva, zpět na začátek"><b>不二</b><span>ne-dva</span></a>
+<div class="uv-crumb"><a class="uv-home" href="../" aria-label="Úvahovna, všechny úvahy"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="9" cy="13.5" r="1.4" fill="currentColor"/><circle cx="14.5" cy="9.5" r="1.4" fill="currentColor"/><path d="M9 13.5 14.5 9.5" stroke="currentColor" stroke-width="1"/></svg><span>úvahovna</span></a><span class="uv-sep" aria-hidden="true">/</span><a class="brand" href="#uvod" aria-label="Ne-dva, zpět na začátek"><b>不二</b><span>ne-dva</span></a></div>
 
 <nav class="dots" aria-label="Kapitoly">
   <a href="#uvod" data-label="Ne-dva" aria-label="Úvod"></a>
@@ -1456,8 +1457,15 @@ html:not(.js) .ja-more{display:none}
 </section>
 </main>
 
+<nav class="uv-more" aria-labelledby="uv-more-h">
+  <h2 id="uv-more-h">Pokračovat v Úvahovně</h2>
+  <ul class="uv-list">
+    <li><a class="uv-card" href="../zit-obe-pravdy/"><span class="uv-kind">02 · Interaktivní příručka</span><b class="uv-title">Žít obě pravdy</b><span class="uv-sub">Jak se absolutní pravda projevuje v běžném dni</span><span class="uv-rel">Navazuje na tuto esej: jak s oběma pravdami žít.</span><span class="uv-go">Otevřít <i aria-hidden="true">→</i></span></a></li>
+    <li><a class="uv-card" href="../bolest-2026/"><span class="uv-kind">03 · Interaktivní esej</span><b class="uv-title">Bolest 2.026</b><span class="uv-sub">Jak bolestí projít</span><span class="uv-rel">Dva šípy v praxi: jak bolestí projít a nenechat se jí vést.</span><span class="uv-go">Otevřít <i aria-hidden="true">→</i></span></a></li>
+  </ul>
+  <a class="uv-all" href="../">← Všechny úvahy</a>
+</nav>
 <footer class="site-foot">
-  <p class="foot-home"><a href="../">← Úvahovna · všechny projekty</a></p>
   <p><b>Ne-dva</b> — interaktivní esej o nedualitě. Vychází z poznámek „Dvě pravdy a Sútra srdce“, verze 2.7.</p>
   <p>Inspirace: Sútra srdce, Nágárdžuna a škola madhjamaka, Congkhapa, Advaita Védánta, Nisargadatta Maharádž, Jiří Charvát — <i>Jak se stát nikým</i>. Citace a myšlenky učitelů jsou volné parafráze.</p>
   <p>Sútra srdce a madhjamaka: Nágárdžuna, <i>Mūlamadhyamakakārikā</i> 24.8–10 a 24.18; 84000, <i>The Heart of the Perfection of Wisdom</i> (Toh 21); Nattier (1992); Thich Nhat Hanh, <i>Srdce porozumění</i>; Stanford Encyclopedia of Philosophy (Madhyamaka; The Theory of Two Truths).</p>

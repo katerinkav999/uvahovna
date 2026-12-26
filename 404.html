@@ -1,8 +1,7 @@
 <!doctype html>
 <html lang="cs">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <meta name="robots" content="noindex">
 <title>Stránka nenalezena · Úvahovna</title>
@@ -18,8 +17,13 @@ main{max-width:560px;text-align:center}
 svg{width:120px;height:120px;margin:0 auto 28px;display:block}
 h1{margin:0 0 14px;font:400 clamp(40px,8vw,64px)/1.05 var(--serif)}
 p{margin:0 0 28px;color:var(--dim)}
-a{display:inline-block;padding:12px 22px;border:1px solid var(--line);border-radius:999px;color:var(--text);text-decoration:none;transition:border-color .3s}
-a:hover{border-color:var(--gold)}
+.home{display:inline-block;padding:12px 22px;border:1px solid var(--line);border-radius:999px;color:var(--text);text-decoration:none;transition:border-color .3s}
+.home:hover{border-color:var(--gold)}
+.list{list-style:none;margin:0 0 30px;padding:0;display:grid;gap:10px;text-align:left}
+.list a{display:flex;flex-direction:column;gap:2px;padding:14px 20px;border:1px solid var(--line);border-radius:16px;color:var(--text);text-decoration:none;font:400 22px/1.25 var(--serif);transition:border-color .3s}
+.list a:hover{border-color:var(--gold)}
+.list span{font:400 11.5px/1.4 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+.k{margin:0 0 12px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
 :focus-visible{outline:2px solid var(--gold);outline-offset:4px}
 </style>
 </head>
@@ -27,8 +31,16 @@ a:hover{border-color:var(--gold)}
 <main>
   <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="44" fill="none" stroke="#d2b277" stroke-width="1.2" stroke-dasharray="2 7"/></svg>
   <h1>Tady nic není.</h1>
-  <p>Stránka, kterou hledáte, neexistuje. Nebo zatím ne.</p>
-  <a href="/">← Zpět do Úvahovny</a>
+  <p>Tahle stránka neexistuje. Nebo zatím ne.</p>
+  <nav aria-labelledby="k404">
+  <p class="k" id="k404">Úvahy</p>
+  <ul class="list">
+    <li><a href="/nedualita/"><span>01 · Interaktivní esej</span>Ne-dva</a></li>
+    <li><a href="/zit-obe-pravdy/"><span>02 · Interaktivní příručka</span>Žít obě pravdy</a></li>
+    <li><a href="/bolest-2026/"><span>03 · Interaktivní esej</span>Bolest 2.026</a></li>
+  </ul>
+  </nav>
+  <a class="home" href="/">← Zpět do Úvahovny</a>
 </main>
 </body>
 </html>
